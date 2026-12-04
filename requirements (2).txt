@@ -1,7 +1,6 @@
-flask>=3.0
-gunicorn>=22.0
-numpy>=1.26,<3
-keras==3.13.2
-tensorflow-cpu>=2.16.1
-# Uncomment only if you saved a scaler/encoder made with scikit-learn:
-# scikit-learn==<same version used in your training notebook>
+flask
+gunicorn
+numpy
+keras
+tensorflow-cpu
+
